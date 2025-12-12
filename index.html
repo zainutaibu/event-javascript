@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cybersecurity Awareness</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Cybersecurity Awareness Survey</h1>
+    <p>Assess your cybersecurity habits and learn how to stay safe online.</p>
+  </header>
+
+  <section class="survey">
+    <h2>Quick Survey</h2>
+    <form id="surveyForm">
+      <label>1. Do you use the same password for multiple sites?</label><br/>
+      <input type="radio" name="q1" value="Yes" /> Yes
+      <input type="radio" name="q1" value="No" /> No<br/><br/>
+
+      <label>2. Do you regularly update your devices?</label><br/>
+      <input type="radio" name="q2" value="Yes" /> Yes
+      <input type="radio" name="q2" value="No" /> No<br/><br/>
+
+      <label>3. Have you heard of phishing emails?</label><br/>
+      <input type="radio" name="q3" value="Yes" /> Yes
+      <input type="radio" name="q3" value="No" /> No<br/><br/>
+
+      <button type="button" onclick="submitSurvey()">Submit</button>
+    </form>
+    <div id="result"></div>
+  </section>
+
+  <section class="tips">
+    <h2>Cybersecurity Tips</h2>
+    <ul>
+      <li>Use strong, unique passwords for each account.</li>
+      <li>Enable two-factor authentication wherever possible.</li>
+      <li>Be cautious with links and attachments in emails.</li>
+      <li>Keep your software and systems updated.</li>
+      <li>Don’t share personal info on untrusted websites.</li>
+    </ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
